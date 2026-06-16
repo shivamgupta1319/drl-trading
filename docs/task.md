@@ -32,18 +32,19 @@
 
 ## Step 5: DRL Agent (Phase 3b)
 
-- [ ] `src/agent/hyperparams.py` — PPO/A2C/SAC configs
-- [ ] `src/agent/trainer.py` — Training pipeline with SB3
-- [ ] `src/agent/evaluator.py` — Backtesting + walk-forward
-- [ ] `scripts/train.py` — CLI training script
-- [ ] `notebooks/02_train_agent.ipynb` — Colab training notebook
+- [x] `src/agent/hyperparams.py` — PPO/A2C/SAC configs
+- [x] `src/agent/trainer.py` — Training pipeline with SB3
+- [x] `src/agent/evaluator.py` — Backtesting + walk-forward
+- [x] `scripts/train.py` — CLI training script
+- [x] `notebooks/02_train_agent.ipynb` — Colab training notebook
+- [x] `scripts/evaluate.py` — Backtest evaluation script (Newly Added)
 
 ## Step 6: Live Paper Trading (Phase 4)
 
-- [ ] `src/live/logger.py` — Trade + daily logging
-- [ ] `src/live/scheduler.py` — Market hours scheduler
-- [ ] `src/live/trading_loop.py` — Main inference loop
-- [ ] `scripts/paper_trade.py` — CLI entry point
+- [x] `src/live/logger.py` — Trade + daily logging
+- [x] `src/live/scheduler.py` — Market hours scheduler
+- [x] `src/live/trading_loop.py` — Main inference loop
+- [x] `scripts/paper_trade.py` — CLI entry point
 
 ## Step 7: Analytics (Phase 5)
 
