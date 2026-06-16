@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "drl-trading"
+version = "0.1.0"
+description = "Deep Reinforcement Learning Trading System for NSE India (Intraday)"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+dependencies = [
+    # Data
+    "yfinance>=0.2.30",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "pandas-ta-classic>=0.6.20",
+
+    # RL / ML
+    "gymnasium>=0.29",
+    "stable-baselines3>=2.1",
+    "torch>=2.0",
+    "tensorboard>=2.14",
+
+    # Database
+    # sqlite3 is built-in
+
+    # Scheduling & Live Trading
+    "apscheduler>=3.10",
+
+    # Visualization
+    "matplotlib>=3.7",
+    "plotly>=5.15",
+
+    # Utilities
+    "rich>=13.0",
+    "python-dateutil>=2.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ipykernel>=6.25",
+    "jupyter>=1.0",
+    "nbformat>=5.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "config*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
